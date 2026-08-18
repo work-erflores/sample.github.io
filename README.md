@@ -1,2 +1,3 @@
 # sample.github.io
-attempt to do github pages
+
+This is an attempt to create a public SSG
